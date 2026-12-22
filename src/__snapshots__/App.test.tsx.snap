@@ -123,28 +123,30 @@ exports[`renders default snapshot 1`] = `
                   |
                 </i>
               </span>
-              bound HTMLSelectElement {
-                "0": <option
+              <select
+                class="template-select"
+              >
+                <option
                   value=""
                 >
                   &lt;Select template&gt;
-                </option>,
-                "1": <option
+                </option>
+                <option
                   value="default sample"
                 >
                   default sample
-                </option>,
-                "2": <option
+                </option>
+                <option
                   value="simple monolith"
                 >
                   simple monolith
-                </option>,
-                "3": <option
+                </option>
+                <option
                   value="simple microservice"
                 >
                   simple microservice
-                </option>,
-              }
+                </option>
+              </select>
             </div>
             <div
               class="tools-inner"
@@ -239,13 +241,14 @@ exports[`renders default snapshot 1`] = `
                   autocorrect="off"
                   spellcheck="false"
                   style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline-color: none; outline-style: none; outline-width: initial;"
-                  tabindex=""
+                  tabindex="0"
                 />
               </div>
               <div
                 class="CodeMirror-vscrollbar"
                 cm-not-content="true"
                 style="display: block; bottom: 0px;"
+                tabindex="-1"
               >
                 <div
                   style="min-width: 1px; height: 166px;"
@@ -255,6 +258,7 @@ exports[`renders default snapshot 1`] = `
                 class="CodeMirror-hscrollbar"
                 cm-not-content="true"
                 style="display: block; right: 0px; left: 0px;"
+                tabindex="-1"
               >
                 <div
                   style="height: 100%; min-height: 1px; width: 53px;"
@@ -723,28 +727,30 @@ exports[`renders default snapshot 1`] = `
                 |
               </i>
             </span>
-            bound HTMLSelectElement {
-              "0": <option
+            <select
+              class="template-select"
+            >
+              <option
                 value=""
               >
                 &lt;Select template&gt;
-              </option>,
-              "1": <option
+              </option>
+              <option
                 value="default sample"
               >
                 default sample
-              </option>,
-              "2": <option
+              </option>
+              <option
                 value="simple monolith"
               >
                 simple monolith
-              </option>,
-              "3": <option
+              </option>
+              <option
                 value="simple microservice"
               >
                 simple microservice
-              </option>,
-            }
+              </option>
+            </select>
           </div>
           <div
             class="tools-inner"
@@ -839,13 +845,14 @@ exports[`renders default snapshot 1`] = `
                 autocorrect="off"
                 spellcheck="false"
                 style="position: absolute; bottom: -1em; padding: 0px; width: 1000px; height: 1em; min-height: 1em; outline-color: none; outline-style: none; outline-width: initial;"
-                tabindex=""
+                tabindex="0"
               />
             </div>
             <div
               class="CodeMirror-vscrollbar"
               cm-not-content="true"
               style="display: block; bottom: 0px;"
+              tabindex="-1"
             >
               <div
                 style="min-width: 1px; height: 166px;"
@@ -855,6 +862,7 @@ exports[`renders default snapshot 1`] = `
               class="CodeMirror-hscrollbar"
               cm-not-content="true"
               style="display: block; right: 0px; left: 0px;"
+              tabindex="-1"
             >
               <div
                 style="height: 100%; min-height: 1px; width: 53px;"
