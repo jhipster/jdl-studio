@@ -8,6 +8,8 @@ import { nodePolyfills } from "vite-plugin-node-polyfills";
 // https://vitejs.dev/config/
 export default defineConfig({
   base: "./",
+  // react-lineicons is a CommonJS package. Without this, its default import is an object instead of the component.
+  legacy: { inconsistentCjsInterop: true },
   plugins: [
     react(),
     viteTsconfigPaths(),
