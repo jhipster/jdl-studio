@@ -221,7 +221,7 @@ header {
 .studio {
   // Line number (gutter) colors. Override these custom properties to customize
   // the editor gutter, for example:
-  //   .studio { --jdl-line-number-color: #f8f8f2; }
+  //   body .studio { --jdl-line-number-color: #f8f8f2; }
   // The light theme overrides them further down in this file.
   --jdl-line-number-color: #93a1a1;
   --jdl-line-number-error-color: #e6edf3;
