@@ -35,5 +35,5 @@ if [ -z "$(git status --porcelain)" ]; then
     git checkout $SRC_BRANCH
 else
     echo ">> Working directory is not clean. Commit changes and try again!"
-    exit
+    exit 1
 fi

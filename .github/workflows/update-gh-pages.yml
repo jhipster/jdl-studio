@@ -25,7 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
       - name: NPM install
-        run: npm i --legacy-peer-deps
+        run: npm ci --legacy-peer-deps
       - name: NPM deploy
         run: npm run deploy
