@@ -23,7 +23,6 @@
     "vitest": "^5.0.5"
   },
   "dependencies": {
-    "canvas": "2.11.2",
     "codemirror": "5.x",
     "generator-jhipster": "github:jhipster/generator-jhipster#main",
     "graphre": "0.1.3",
